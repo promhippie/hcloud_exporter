@@ -1,5 +1,11 @@
 # Changelog
 
+## [3.33.1](https://github.com/promhippie/hcloud_exporter/compare/v3.33.0...v3.33.1) (2026-11-30)
+
+### Bugfixes
+
+* **build:** pass GOARM for arm/v6 and arm/v7 docker builds ([ebc3511](https://github.com/promhippie/hcloud_exporter/commit/ebc3511704b80a22800b1bda6f3a4e67fb481048))
+
 ## [3.33.0](https://github.com/promhippie/hcloud_exporter/compare/v3.32.3...v3.33.0) (2026-11-23)
 
 ### Features
