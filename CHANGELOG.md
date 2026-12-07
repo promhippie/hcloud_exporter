@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.34.0](https://github.com/promhippie/hcloud_exporter/compare/v3.33.1...v3.34.0) (2026-12-07)
+
+### Features
+
+* **minor:** update alpine docker tag to v3.25 ([c1797c1](https://github.com/promhippie/hcloud_exporter/commit/c1797c1152bd7915c676e3c04681025f59c79c0d))
+* **minor:** update module github.com/hetznercloud/hcloud-go/v2 to v2.54.0 ([#607](https://github.com/promhippie/hcloud_exporter/issues/607)) ([b8c3032](https://github.com/promhippie/hcloud_exporter/commit/b8c3032c6556b801059f905ac7165527da53c31c))
+
 ## [3.33.1](https://github.com/promhippie/hcloud_exporter/compare/v3.33.0...v3.33.1) (2026-11-30)
 
 ### Bugfixes
