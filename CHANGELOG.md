@@ -1,5 +1,17 @@
 # Changelog
 
+## [3.36.0](https://github.com/promhippie/hcloud_exporter/compare/v3.35.0...v3.36.0) (2026-12-21)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.16.0 ([#636](https://github.com/promhippie/hcloud_exporter/issues/636)) ([49641bf](https://github.com/promhippie/hcloud_exporter/commit/49641bf67f582b5c9cc4ada87f96642cc5dbdf76))
+
+### Bugfixes
+
+* **deps:** update docker digests ([#630](https://github.com/promhippie/hcloud_exporter/issues/630)) ([0eda34b](https://github.com/promhippie/hcloud_exporter/commit/0eda34b27a75010395d135e53e9d3e26a6ee8c8b))
+* **deps:** update docker digests ([#631](https://github.com/promhippie/hcloud_exporter/issues/631)) ([a20e3ef](https://github.com/promhippie/hcloud_exporter/commit/a20e3efe6faf72eaf429ae8944e4304ea7c8783e))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#633](https://github.com/promhippie/hcloud_exporter/issues/633)) ([efef785](https://github.com/promhippie/hcloud_exporter/commit/efef785625fd3a48a5aac8e2c37a8826e69b2268))
+
 ## [3.35.0](https://github.com/promhippie/hcloud_exporter/compare/v3.34.0...v3.35.0) (2026-12-15)
 
 ### Features
