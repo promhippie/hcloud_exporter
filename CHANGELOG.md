@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.37.0](https://github.com/promhippie/hcloud_exporter/compare/v3.36.0...v3.37.0) (2026-12-28)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.17.0 ([#646](https://github.com/promhippie/hcloud_exporter/issues/646)) ([bef3a3e](https://github.com/promhippie/hcloud_exporter/commit/bef3a3e13ed0600ca8feab7e53afdfe5b95b7e65))
+
+### Bugfixes
+
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.1 ([#639](https://github.com/promhippie/hcloud_exporter/issues/639)) ([ac92473](https://github.com/promhippie/hcloud_exporter/commit/ac924739fa9793510719be11e6d43e4539a3d155))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.2 ([#643](https://github.com/promhippie/hcloud_exporter/issues/643)) ([6b3d345](https://github.com/promhippie/hcloud_exporter/commit/6b3d345483ec3f85a3f24b009f8a10869eab7625))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.3 ([#645](https://github.com/promhippie/hcloud_exporter/issues/645)) ([8bbac9d](https://github.com/promhippie/hcloud_exporter/commit/8bbac9db5f89732b9f0e87ae4046f139ef37ab23))
+* **patch:** update module github.com/urfave/cli/v3 to v3.17.1 ([#648](https://github.com/promhippie/hcloud_exporter/issues/648)) ([3ee2410](https://github.com/promhippie/hcloud_exporter/commit/3ee241085f71366b16bf12b3dbdaf17f6f2e755f))
+
 ## [3.36.0](https://github.com/promhippie/hcloud_exporter/compare/v3.35.0...v3.36.0) (2026-12-21)
 
 ### Features
